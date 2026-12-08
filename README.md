@@ -28,4 +28,4 @@ A lightweight desktop GUI tool for preparing Twitch subscriber badges, channel p
 
 * **Author:** Ilya "Sensbox" Kovalev
 * **Contact:** [ilyakovalev94@gmail.com](mailto:ilyakovalev94@gmail.com)
-* **Support the project:** [DonationAlerts](https://donationalerts.com)
+* **Support the project:** [DonationAlerts](https://www.donationalerts.com/r/sensbox)
