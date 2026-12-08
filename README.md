@@ -23,3 +23,9 @@ A lightweight desktop GUI tool for preparing Twitch subscriber badges, channel p
 1. Install dependencies:
    ```bash
    pip install pillow tkinterdnd2 imageio-ffmpeg
+
+## Author & Support
+
+* **Author:** Ilya "Sensbox" Kovalev
+* **Contact:** [ilyakovalev94@gmail.com](mailto:ilyakovalev94@gmail.com)
+* **Support the project:** [DonationAlerts](https://donationalerts.com)
